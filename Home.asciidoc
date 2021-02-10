@@ -22,4 +22,19 @@ Específicos:
 
 *ALCANCE*
 
+Este sistema de automatización tiene como propósito realizar un seguimiento de la asistencia de docentes/alumnos para comprobar si están cumpliendo con los horarios establecidos por las autoridades de la institución educativa, por ende se realizara un registro académico de la institución educativa, también contara con los siguientes módulos:
+
+*- Módulo Docente*
+
+En este modulo se registrara la información general de los docentes, se asignara materias con su respectivo horario.
+
+*- Módulo Alumno*
+
+Controlará la información de alumnos, así también nos permitirá ingresar datos de nuevos alumnos con sus datos personales.
+
+*- Módulo consulta*
+
+Se encargara de generar los reportes o consultas que sean solicitadas por el Jefe de Área de la institución educativa.
+
+*CARACTERÍSTICAS DE LOS USUARIOS*
 
