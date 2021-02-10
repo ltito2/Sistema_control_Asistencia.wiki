@@ -9,7 +9,7 @@ En el proceso de control de asistencia del docente/alumno se asegura la disponib
 
 General:
 
-Diseñar y desarrollar un software en el cual permita registrar la asistencia docente/alumnos por cercanía geográfica, obtener reportes y realizar encuestas o consultas hechas por el Jefe de Area.
+Diseñar y desarrollar un software en el cual permita registrar la asistencia docente/alumnos por cercanía geográfica, obtener reportes y realizar encuestas o consultas hechas por el Jefe de Área.
 
 Específicos:
 
