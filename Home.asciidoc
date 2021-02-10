@@ -1,4 +1,5 @@
 ### Bienvenidos al Sistema_control_Asistencia!
 *INTRODUCCIÓN*
+
 Al referirnos de la automatización de control de asistencia docente/alumno, las instituciones educativas trata de mejorar la calidad de enseñanza mediante la verificación del cumplimiento de las actividades, objetivos, ademas de la puntualidad y responsabilidad en cada uno de ellos, para de esta manera fomentar tanto a los docentes como a los alumnos valores.
 En el proceso de control de asistencia del docente/alumno se asegura la disponibilidad y confiabilidad de la información que requiera las instituciones educativas en un momento determinado y así poder obtener reportes o tomar decisiones oportunas para que estas ausencias no se vuelvan a repetir, y por lo tanto el docente/alumno, al salir exento siga repitiendo inasistencias mas a menudo.
